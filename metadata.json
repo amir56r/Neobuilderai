@@ -1,0 +1,9 @@
+{
+  "name": "NeoBuild AI",
+  "description": "An advanced AI-powered SaaS website builder inspired by Lovable.dev, allowing users to generate and edit high-quality web applications using natural language.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
